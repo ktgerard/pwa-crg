@@ -1,5 +1,5 @@
 FIS CRG Snapshot
-Generated: 2026-09-24T14:47:56.399Z
+Generated: 2026-12-06T14:57:23.501Z
 
 Replace these four files in pwa-crg/data/:
   heads.json
@@ -7,10 +7,10 @@ Replace these four files in pwa-crg/data/:
   head_reference.json
   data_version.json
 
-Operational heads: 975
-Reference-only heads: 1965
-Total HeadDB rows: 2940
-ClubSpecs rows: 6315
+Operational heads: 1098
+Reference-only heads: 3080
+Total HeadDB rows: 4178
+ClubSpecs rows: 6461
 
 Publishing rule: heads.json contains HeadDB records that have at least one ClubSpecsDB row.
 head_reference.json contains every HeadDB record in compact reference form.

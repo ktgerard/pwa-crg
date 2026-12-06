@@ -1,11 +1,11 @@
 {
-  "version": "Phase 2Ca DB Snapshot",
-  "headRows": 975,
-  "referenceHeadRows": 1965,
-  "clubSpecRows": 6315,
+  "version": "Phase 2C DB Snapshot",
+  "headRows": 1098,
+  "referenceHeadRows": 3080,
+  "clubSpecRows": 6461,
   "sourceWorkbook": "Supabase FIS Data Manager",
-  "generatedAt": "2026-09-24",
-  "generatedAtUtc": "2026-09-24T14:47:56.399Z",
+  "generatedAt": "2026-12-06",
+  "generatedAtUtc": "2026-12-06T14:57:23.501Z",
   "phase": "2C Database Snapshot",
-  "totalHeadRows": 2940
+  "totalHeadRows": 4178
 }
