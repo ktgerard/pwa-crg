@@ -1,4 +1,4 @@
-const CACHE_NAME = "fis-crg-spec-print-v4-20261105";
+const CACHE_NAME = "fis-crg-issues-v1";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -12,6 +12,8 @@ const APP_SHELL = [
   "./specifications.css",
   "./specifications.js",
   "./app.js",
+  "./issue-config.js",
+  "./issues.js",
   "./data/adapter_data.json",
   "./adapter.js",
   "./adapter.html",
@@ -34,7 +36,7 @@ self.addEventListener("activate", event => {
 });
 
 self.addEventListener("fetch", event => {
-  if (event.request.method !== "GET") return;
+  if (event.request.method !== "GET" || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(
     caches.match(event.request).then(cached => cached || fetch(event.request).then(response => {
       const clone = response.clone();

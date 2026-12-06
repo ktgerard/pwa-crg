@@ -26,6 +26,7 @@
       <label>Variant<select id="variantSelect"></select></label>
       <label>Release Year<select id="yearSelect"></select></label>
       <label>Search<input id="searchInput" type="search" placeholder="HeadID, notes, category…" /></label>
+      <button id="reportIssueBtn" type="button">Report Data Issue</button>
       <button id="resetBtn" type="button">Reset Filters</button>
     </section>
 
@@ -61,7 +62,16 @@
     <span>Offline-first PWA shell. Data files are replaceable snapshots.</span>
   </footer>
 
-  <script src="app.js"></script>
+  <dialog id="issueDialog"><form id="issueForm">
+<h2>Report Data Issue</h2><label>Issue type<select id="issueType"><option>Missing Head</option><option>Suspect Specs</option></select></label>
+<label>OEM<input id="issueOEM" required maxlength="120"></label><label>Model<input id="issueModel" required maxlength="160"></label>
+<label>Club type<select id="issueClub"><option value="">Unknown</option><option>Driver</option><option>Fairway</option><option>Hybrid</option><option>Iron</option><option>Wedge</option><option>Putter</option></select></label>
+<label>Variant<input id="issueVariant" maxlength="120"></label><label>Release year<input id="issueYear" type="number" min="1800" max="2100"></label>
+<p id="issueHead"></p><label>Notes (optional)<textarea id="issueNotes" rows="3" maxlength="4000"></textarea></label>
+<div id="issueLogin" hidden><p>Sign in once with the service desk account to submit reports.</p><label>Email<input id="issueEmail" type="email" value="store1210@pgatss.com" autocomplete="username"></label><label>Password<input id="issuePassword" type="password" autocomplete="current-password"></label></div>
+<p id="issueMessage" role="status"></p><button type="button" id="issueCancel">Close</button> <button id="issueSubmit" type="submit">Submit report</button><button type="button" id="issueSignOut" hidden>Sign out</button>
+</form></dialog>
+<script src="app.js"></script><script src="issue-config.js"></script><script src="issues.js"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js'));
