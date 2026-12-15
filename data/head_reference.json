@@ -9287,6 +9287,30 @@
     "VisibleByDefaultFlag": "",
     "IdentificationConfidence": ""
   },
+  "CAL|2026|APEX MB TOUR RAW|||IRON": {
+    "HeadID": "CAL|2026|APEX MB TOUR RAW|||IRON",
+    "OEM": "Callaway",
+    "Model": "Apex MB Tour Raw",
+    "Variant": "Standard",
+    "ReleaseYear": "2026",
+    "ClubType": "Iron",
+    "ModelCategory": "Players Blade",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|FULL TOE SP|||WEDGE": {
+    "HeadID": "CAL|2026|FULL TOE SP|||WEDGE",
+    "OEM": "Callaway",
+    "Model": "Full Toe SP",
+    "Variant": "Standard",
+    "ReleaseYear": "2026",
+    "ClubType": "Wedge",
+    "ModelCategory": "Wedge - Full Face High Toe",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
   "CAL|2026|OPUS SP+|||WEDGE": {
     "HeadID": "CAL|2026|OPUS SP+|||WEDGE",
     "OEM": "Callaway",
@@ -9298,6 +9322,42 @@
     "ReferenceTier": "",
     "VisibleByDefaultFlag": "",
     "IdentificationConfidence": ""
+  },
+  "CAL|2026|QUANTUM||MAX|DRIVER": {
+    "HeadID": "CAL|2026|QUANTUM||MAX|DRIVER",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max",
+    "ReleaseYear": "2026",
+    "ClubType": "Driver",
+    "ModelCategory": "Driver - Mid/Low Spin",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||MAX|FAIRWAY": {
+    "HeadID": "CAL|2026|QUANTUM||MAX|FAIRWAY",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max",
+    "ReleaseYear": "2026",
+    "ClubType": "Fairway",
+    "ModelCategory": "Fairway - Game Improvement",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||MAX|HYBRID": {
+    "HeadID": "CAL|2026|QUANTUM||MAX|HYBRID",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max",
+    "ReleaseYear": "2026",
+    "ClubType": "Hybrid",
+    "ModelCategory": "Hybrid - Midsize",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
   },
   "CAL|2026|QUANTUM||MAX|IRON": {
     "HeadID": "CAL|2026|QUANTUM||MAX|IRON",
@@ -9311,6 +9371,66 @@
     "VisibleByDefaultFlag": "",
     "IdentificationConfidence": ""
   },
+  "CAL|2026|QUANTUM||MAX D|DRIVER": {
+    "HeadID": "CAL|2026|QUANTUM||MAX D|DRIVER",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max D",
+    "ReleaseYear": "2026",
+    "ClubType": "Driver",
+    "ModelCategory": "Driver - Draw Bias",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||MAX D|FAIRWAY": {
+    "HeadID": "CAL|2026|QUANTUM||MAX D|FAIRWAY",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max D",
+    "ReleaseYear": "2026",
+    "ClubType": "Fairway",
+    "ModelCategory": "Fairway - Draw Bias",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||MAX FAST|DRIVER": {
+    "HeadID": "CAL|2026|QUANTUM||MAX FAST|DRIVER",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max Fast",
+    "ReleaseYear": "2026",
+    "ClubType": "Driver",
+    "ModelCategory": "Driver - Lightweight",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||MAX FAST|FAIRWAY": {
+    "HeadID": "CAL|2026|QUANTUM||MAX FAST|FAIRWAY",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max Fast",
+    "ReleaseYear": "2026",
+    "ClubType": "Fairway",
+    "ModelCategory": "Fairway - Lightweight",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||MAX FAST|HYBRID": {
+    "HeadID": "CAL|2026|QUANTUM||MAX FAST|HYBRID",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max Fast",
+    "ReleaseYear": "2026",
+    "ClubType": "Hybrid",
+    "ModelCategory": "Hybrid - Lightweight",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
   "CAL|2026|QUANTUM||MAX FAST|IRON": {
     "HeadID": "CAL|2026|QUANTUM||MAX FAST|IRON",
     "OEM": "Callaway",
@@ -9323,6 +9443,18 @@
     "VisibleByDefaultFlag": "",
     "IdentificationConfidence": ""
   },
+  "CAL|2026|QUANTUM||MAX OS|HYBRID": {
+    "HeadID": "CAL|2026|QUANTUM||MAX OS|HYBRID",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Max OS",
+    "ReleaseYear": "2026",
+    "ClubType": "Hybrid",
+    "ModelCategory": "Hybrid - Oversize Draw Bias",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
   "CAL|2026|QUANTUM||MAX OS|IRON": {
     "HeadID": "CAL|2026|QUANTUM||MAX OS|IRON",
     "OEM": "Callaway",
@@ -9334,6 +9466,66 @@
     "ReferenceTier": "",
     "VisibleByDefaultFlag": "",
     "IdentificationConfidence": ""
+  },
+  "CAL|2026|QUANTUM||MINI SPINNER|FAIRWAY": {
+    "HeadID": "CAL|2026|QUANTUM||MINI SPINNER|FAIRWAY",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Mini Spinner",
+    "ReleaseYear": "2026",
+    "ClubType": "Fairway",
+    "ModelCategory": "Fairway - Scoring Wood (High Spin)",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||TI|FAIRWAY": {
+    "HeadID": "CAL|2026|QUANTUM||TI|FAIRWAY",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Ti",
+    "ReleaseYear": "2026",
+    "ClubType": "Fairway",
+    "ModelCategory": "Fairway - Premium Titanium",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||TRIPLE DIAMOND|DRIVER": {
+    "HeadID": "CAL|2026|QUANTUM||TRIPLE DIAMOND|DRIVER",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Triple Diamond",
+    "ReleaseYear": "2026",
+    "ClubType": "Driver",
+    "ModelCategory": "Driver - Low Spin Players",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||TRIPLE DIAMOND|FAIRWAY": {
+    "HeadID": "CAL|2026|QUANTUM||TRIPLE DIAMOND|FAIRWAY",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Triple Diamond",
+    "ReleaseYear": "2026",
+    "ClubType": "Fairway",
+    "ModelCategory": "Fairway - Players",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
+  },
+  "CAL|2026|QUANTUM||TRIPLE DIAMOND MAX|DRIVER": {
+    "HeadID": "CAL|2026|QUANTUM||TRIPLE DIAMOND MAX|DRIVER",
+    "OEM": "Callaway",
+    "Model": "Quantum",
+    "Variant": "Triple Diamond Max",
+    "ReleaseYear": "2026",
+    "ClubType": "Driver",
+    "ModelCategory": "Driver - Low/Mid Spin Players",
+    "ReferenceTier": "",
+    "VisibleByDefaultFlag": "1",
+    "IdentificationConfidence": "High"
   },
   "CLE|1996|VAS DIAMOND|||IRON": {
     "HeadID": "CLE|1996|VAS DIAMOND|||IRON",
