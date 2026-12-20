@@ -1,4 +1,4 @@
-const CACHE_NAME = "fis-crg-search-select-v2";
+const CACHE_NAME = "fis-crg-search-hierarchy-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
