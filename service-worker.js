@@ -1,4 +1,4 @@
-const CACHE_NAME = "fis-crg-issues-v1";
+const CACHE_NAME = "fis-crg-search-select-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -12,6 +12,7 @@ const APP_SHELL = [
   "./specifications.css",
   "./specifications.js",
   "./app.js",
+  "./searchable-select.js",
   "./issue-config.js",
   "./issues.js",
   "./data/adapter_data.json",
@@ -32,7 +33,7 @@ self.addEventListener("install", event => {
 });
 
 self.addEventListener("activate", event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.map(key => key === CACHE_NAME ? null : caches.delete(key)))).then(() => self.clients.claim()));
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.map(key => key.startsWith("fis-crg-") && key !== CACHE_NAME ? caches.delete(key) : null))).then(() => self.clients.claim()));
 });
 
 self.addEventListener("fetch", event => {

@@ -71,7 +71,7 @@
 <div id="issueLogin" hidden><p>Sign in once with the service desk account to submit reports.</p><label>Email<input id="issueEmail" type="email" value="store1210@pgatss.com" autocomplete="username"></label><label>Password<input id="issuePassword" type="password" autocomplete="current-password"></label></div>
 <p id="issueMessage" role="status"></p><button type="button" id="issueCancel">Close</button> <button id="issueSubmit" type="submit">Submit report</button><button type="button" id="issueSignOut" hidden>Sign out</button>
 </form></dialog>
-<script src="app.js"></script><script src="issue-config.js"></script><script src="issues.js"></script>
+<script src="searchable-select.js"></script><script src="app.js"></script><script src="issue-config.js"></script><script src="issues.js"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js'));
