@@ -1,5 +1,5 @@
 FIS CRG Snapshot
-Generated: 2026-12-15T23:24:22.310Z
+Generated: 2026-12-21T01:10:56.095Z
 
 Replace these four files in pwa-crg/data/:
   heads.json
