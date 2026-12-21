@@ -1,5 +1,5 @@
 FIS Shaft PWA Snapshot
-Generated: 2026-12-21T12:31:22.035Z
+Generated: 2026-12-21T16:02:20.792Z
 
 Replace these three files in pwa-crg/data/:
   shaft_families.json
