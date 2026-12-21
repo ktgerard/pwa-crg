@@ -1,15 +1,15 @@
 FIS Shaft PWA Snapshot
-Generated: 2026-09-24T14:48:00.278Z
+Generated: 2026-12-21T12:31:22.035Z
 
 Replace these three files in pwa-crg/data/:
   shaft_families.json
   shaft_family_details.json
   oem_shaft_xref.json
 
-Shaft families: 2500
-Detailed shaft families: 930
+Shaft families: 2511
+Detailed shaft families: 941
 Reference-only families: 1570
-ShaftDB rows summarized: 3191
+ShaftDB rows summarized: 3244
 OEM shaft XRef rows: 3326
 
 The JSON structures match the existing OEM Shaft Reference PWA contract.

@@ -2676,6 +2676,98 @@
     "currentRecordCount": 0,
     "recordCount": 2
   },
+  "FUJIKURA|ATMOS TS|ATMOS TS FOH 5": {
+    "weights": [
+      "56",
+      "58",
+      "59"
+    ],
+    "weightClasses": [
+      "50s"
+    ],
+    "flexes": [
+      "R",
+      "S",
+      "X"
+    ],
+    "torqueMin": 3.6,
+    "torqueMax": 3.7,
+    "launch": [
+      "M",
+      "M/H"
+    ],
+    "spin": [
+      "M/L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 3
+  },
+  "FUJIKURA|ATMOS TS|ATMOS TS FOH 6": {
+    "weights": [
+      "64",
+      "66",
+      "68"
+    ],
+    "weightClasses": [
+      "60s"
+    ],
+    "flexes": [
+      "R",
+      "S",
+      "X"
+    ],
+    "torqueMin": 3.3,
+    "torqueMax": 3.3,
+    "launch": [
+      "M/H"
+    ],
+    "spin": [
+      "L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 3
+  },
+  "FUJIKURA|ATMOS TS|ATMOS TS FOH 7": {
+    "weights": [
+      "76",
+      "78"
+    ],
+    "weightClasses": [
+      "70s"
+    ],
+    "flexes": [
+      "S",
+      "X"
+    ],
+    "torqueMin": 3.1,
+    "torqueMax": 3.1,
+    "launch": [
+      "M/H"
+    ],
+    "spin": [
+      "L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 2
+  },
   "FUJIKURA|ATMOS TS|ATMOS TS HYBRID BLACK 9": {
     "weights": [
       "96",
@@ -2849,6 +2941,95 @@
     ],
     "currentRecordCount": 0,
     "recordCount": 2
+  },
+  "FUJIKURA|ATMOS|ATMOS BLUE 5": {
+    "weights": [
+      "55"
+    ],
+    "weightClasses": [
+      "50s"
+    ],
+    "flexes": [
+      "R",
+      "R2",
+      "S"
+    ],
+    "torqueMin": 4.6,
+    "torqueMax": 5,
+    "launch": [
+      "M"
+    ],
+    "spin": [
+      "M",
+      "M/L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 3
+  },
+  "FUJIKURA|ATMOS|ATMOS BLUE 6": {
+    "weights": [
+      "65"
+    ],
+    "weightClasses": [
+      "60s"
+    ],
+    "flexes": [
+      "R",
+      "R2",
+      "S"
+    ],
+    "torqueMin": 4.5,
+    "torqueMax": 5,
+    "launch": [
+      "M"
+    ],
+    "spin": [
+      "M",
+      "M/L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 3
+  },
+  "FUJIKURA|ATMOS|ATMOS BLUE 7": {
+    "weights": [
+      "75"
+    ],
+    "weightClasses": [
+      "70s"
+    ],
+    "flexes": [
+      "R",
+      "S",
+      "X"
+    ],
+    "torqueMin": 4.2,
+    "torqueMax": 4.6,
+    "launch": [
+      "M"
+    ],
+    "spin": [
+      "M"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 3
   },
   "FUJIKURA|ATMOS|ATMOS RED 5": {
     "weights": [
@@ -3525,6 +3706,96 @@
       "Mfr"
     ],
     "currentRecordCount": 2,
+    "recordCount": 2
+  },
+  "FUJIKURA|MOTORE X|MOTORE X HB 6": {
+    "weights": [
+      "65",
+      "66",
+      "67"
+    ],
+    "weightClasses": [
+      "60s"
+    ],
+    "flexes": [
+      "R",
+      "R2",
+      "S"
+    ],
+    "torqueMin": 3,
+    "torqueMax": 3.6,
+    "launch": [
+      "M"
+    ],
+    "spin": [
+      "M"
+    ],
+    "tipSizes": [
+      "0.37"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 3
+  },
+  "FUJIKURA|MOTORE X|MOTORE X HB 7": {
+    "weights": [
+      "75",
+      "76"
+    ],
+    "weightClasses": [
+      "70s"
+    ],
+    "flexes": [
+      "R",
+      "S"
+    ],
+    "torqueMin": 3,
+    "torqueMax": 3,
+    "launch": [
+      "M"
+    ],
+    "spin": [
+      "M"
+    ],
+    "tipSizes": [
+      "0.37"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 2
+  },
+  "FUJIKURA|MOTORE X|MOTORE X HB 8": {
+    "weights": [
+      "86",
+      "87"
+    ],
+    "weightClasses": [
+      "80s"
+    ],
+    "flexes": [
+      "S",
+      "X"
+    ],
+    "torqueMin": 2.6,
+    "torqueMax": 2.6,
+    "launch": [
+      "M",
+      "M/L"
+    ],
+    "spin": [
+      "M"
+    ],
+    "tipSizes": [
+      "0.37"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
     "recordCount": 2
   },
   "FUJIKURA|PRO 75 95|PRO 75 95 IRON": {
@@ -4940,6 +5211,58 @@
     "currentRecordCount": 0,
     "recordCount": 2
   },
+  "FUJIKURA|SPEEDER NX|SPEEDER NX BLUE": {
+    "weights": [
+      "45.5",
+      "47",
+      "48.5",
+      "50",
+      "51.5",
+      "53",
+      "54.5",
+      "56",
+      "62",
+      "63.5",
+      "65",
+      "67",
+      "73",
+      "74.5",
+      "76",
+      "86"
+    ],
+    "weightClasses": [
+      "40s",
+      "50s",
+      "60s",
+      "70s",
+      "80s"
+    ],
+    "flexes": [
+      "R",
+      "R2",
+      "S",
+      "SR",
+      "TX",
+      "X"
+    ],
+    "torqueMin": 2.5,
+    "torqueMax": 5.4,
+    "launch": [
+      "M/H"
+    ],
+    "spin": [
+      "M/H",
+      "M/L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
+    "recordCount": 16
+  },
   "FUJIKURA|SPEEDER NX|SPEEDER NX GOLD": {
     "weights": [
       "44",
@@ -4986,6 +5309,56 @@
       "GW / Mfr"
     ],
     "currentRecordCount": 13,
+    "recordCount": 13
+  },
+  "FUJIKURA|SPEEDER NX|SPEEDER NX GREEN": {
+    "weights": [
+      "48",
+      "49.5",
+      "51",
+      "52.5",
+      "54.5",
+      "56",
+      "57.5",
+      "59",
+      "65",
+      "66.5",
+      "68",
+      "76",
+      "77.5"
+    ],
+    "weightClasses": [
+      "40s",
+      "50s",
+      "60s",
+      "70s"
+    ],
+    "flexes": [
+      "R",
+      "R2",
+      "S",
+      "SR",
+      "X"
+    ],
+    "torqueMin": 3,
+    "torqueMax": 5.7,
+    "launch": [
+      "M",
+      "M/H",
+      "M/L"
+    ],
+    "spin": [
+      "L",
+      "M",
+      "M/L"
+    ],
+    "tipSizes": [
+      "0.335"
+    ],
+    "availability": [
+      "Secondary market / Archive"
+    ],
+    "currentRecordCount": 0,
     "recordCount": 13
   },
   "FUJIKURA|SPEEDER NX|SPEEDER NX VIOLET": {

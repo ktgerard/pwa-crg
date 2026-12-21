@@ -737,7 +737,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "9",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -751,7 +751,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "10",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3383,7 +3383,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3397,7 +3397,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3411,7 +3411,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3425,7 +3425,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -4297,6 +4297,48 @@
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
+  "FUJIKURA|ATMOS TS|ATMOS TS FOH 5": {
+    "ShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS FOH 5",
+    "CanonicalShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS FOH 5",
+    "OEM": "FUJIKURA",
+    "Series": "ATMOS TS",
+    "FamilyName": "ATMOS TS FOH 5",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "3",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
+  "FUJIKURA|ATMOS TS|ATMOS TS FOH 6": {
+    "ShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS FOH 6",
+    "CanonicalShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS FOH 6",
+    "OEM": "FUJIKURA",
+    "Series": "ATMOS TS",
+    "FamilyName": "ATMOS TS FOH 6",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "3",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
+  "FUJIKURA|ATMOS TS|ATMOS TS FOH 7": {
+    "ShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS FOH 7",
+    "CanonicalShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS FOH 7",
+    "OEM": "FUJIKURA",
+    "Series": "ATMOS TS",
+    "FamilyName": "ATMOS TS FOH 7",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "2",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
   "FUJIKURA|ATMOS TS|ATMOS TS HYBRID BLACK 9": {
     "ShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS HYBRID BLACK 9",
     "CanonicalShaftFamilyID": "FUJIKURA|ATMOS TS|ATMOS TS HYBRID BLACK 9",
@@ -4380,6 +4422,48 @@
     "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
+  },
+  "FUJIKURA|ATMOS|ATMOS BLUE 5": {
+    "ShaftFamilyID": "FUJIKURA|ATMOS|ATMOS BLUE 5",
+    "CanonicalShaftFamilyID": "FUJIKURA|ATMOS|ATMOS BLUE 5",
+    "OEM": "FUJIKURA",
+    "Series": "ATMOS",
+    "FamilyName": "ATMOS Blue 5",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "3",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
+  "FUJIKURA|ATMOS|ATMOS BLUE 6": {
+    "ShaftFamilyID": "FUJIKURA|ATMOS|ATMOS BLUE 6",
+    "CanonicalShaftFamilyID": "FUJIKURA|ATMOS|ATMOS BLUE 6",
+    "OEM": "FUJIKURA",
+    "Series": "ATMOS",
+    "FamilyName": "ATMOS Blue 6",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "3",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
+  "FUJIKURA|ATMOS|ATMOS BLUE 7": {
+    "ShaftFamilyID": "FUJIKURA|ATMOS|ATMOS BLUE 7",
+    "CanonicalShaftFamilyID": "FUJIKURA|ATMOS|ATMOS BLUE 7",
+    "OEM": "FUJIKURA",
+    "Series": "ATMOS",
+    "FamilyName": "ATMOS Blue 7",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "3",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
   },
   "FUJIKURA|ATMOS|ATMOS RED 5": {
     "ShaftFamilyID": "FUJIKURA|ATMOS|ATMOS RED 5",
@@ -4702,6 +4786,48 @@
     "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
+  },
+  "FUJIKURA|MOTORE X|MOTORE X HB 6": {
+    "ShaftFamilyID": "FUJIKURA|MOTORE X|MOTORE X HB 6",
+    "CanonicalShaftFamilyID": "FUJIKURA|MOTORE X|MOTORE X HB 6",
+    "OEM": "FUJIKURA",
+    "Series": "Motore X",
+    "FamilyName": "Motore X HB 6",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "3",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Hybrid",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
+  "FUJIKURA|MOTORE X|MOTORE X HB 7": {
+    "ShaftFamilyID": "FUJIKURA|MOTORE X|MOTORE X HB 7",
+    "CanonicalShaftFamilyID": "FUJIKURA|MOTORE X|MOTORE X HB 7",
+    "OEM": "FUJIKURA",
+    "Series": "Motore X",
+    "FamilyName": "Motore X HB 7",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "2",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Hybrid",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
+  },
+  "FUJIKURA|MOTORE X|MOTORE X HB 8": {
+    "ShaftFamilyID": "FUJIKURA|MOTORE X|MOTORE X HB 8",
+    "CanonicalShaftFamilyID": "FUJIKURA|MOTORE X|MOTORE X HB 8",
+    "OEM": "FUJIKURA",
+    "Series": "Motore X",
+    "FamilyName": "Motore X HB 8",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "2",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Hybrid",
+    "SourceStatus": "Historical Backfill Candidate",
+    "Notes": "Fujikura historical backfill; official Fujikura legacy source. Create family before ShaftDB configuration import; reconcile counts/flags after commit."
   },
   "FUJIKURA|OEM STOCK|26 3 TOUR PLATFORM GRAPHITE": {
     "ShaftFamilyID": "FUJIKURA|OEM STOCK|26 3 TOUR PLATFORM GRAPHITE",
@@ -8035,6 +8161,20 @@
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
+  "FUJIKURA|SPEEDER NX|SPEEDER NX BLUE": {
+    "ShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX BLUE",
+    "CanonicalShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX BLUE",
+    "OEM": "FUJIKURA",
+    "Series": "Speeder NX",
+    "FamilyName": "Speeder NX Blue",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "16",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical source - verification pending",
+    "Notes": "Original NX generation; separate from NX Gold/Violet and OEM-stock NX. Source: [primary, user-uploaded] Speeder_NX.docx -- continuation of the same official Fujikura Legacy Shafts table format the main page's length limit had cut off from.; detailed configurations staged pending official specification validation."
+  },
   "FUJIKURA|SPEEDER NX|SPEEDER NX GOLD": {
     "ShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX GOLD",
     "CanonicalShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX GOLD",
@@ -8048,6 +8188,20 @@
     "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
+  },
+  "FUJIKURA|SPEEDER NX|SPEEDER NX GREEN": {
+    "ShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX GREEN",
+    "CanonicalShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX GREEN",
+    "OEM": "FUJIKURA",
+    "Series": "Speeder NX",
+    "FamilyName": "Speeder NX Green",
+    "Material": "Graphite",
+    "HasDetailedShaftDBRecord": "1",
+    "ShaftDBRecordCount": "13",
+    "ReferenceOnlyFlag": "0",
+    "ClubTypes": "Wood",
+    "SourceStatus": "Historical source - verification pending",
+    "Notes": "Original NX generation; separate from NX Gold/Violet and OEM-stock NX. Source: [primary, user-uploaded] Speeder_NX.docx -- continuation of the same official Fujikura Legacy Shafts table format the main page's length limit had cut off from.; detailed configurations staged pending official specification validation."
   },
   "FUJIKURA|SPEEDER NX|SPEEDER NX VIOLET": {
     "ShaftFamilyID": "FUJIKURA|SPEEDER NX|SPEEDER NX VIOLET",
@@ -14037,7 +14191,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "35",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14065,7 +14219,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "11",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14163,7 +14317,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "37",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14205,7 +14359,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "18",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -18993,7 +19147,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "14",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -19007,7 +19161,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "12",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -19021,7 +19175,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "7",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -21099,7 +21253,7 @@
   },
   "PROJECT X|OEM STOCK|PROJECT X LZ STEEL": {
     "ShaftFamilyID": "PROJECT X|OEM STOCK|PROJECT X LZ STEEL",
-    "CanonicalShaftFamilyID": "",
+    "CanonicalShaftFamilyID": "PROJECT X|PROJECT X LZ|LZ STEEL",
     "OEM": "PROJECT X",
     "Series": "OEM STOCK",
     "FamilyName": "PROJECT X LZ STEEL",
@@ -34981,7 +35135,7 @@
     "HasDetailedShaftDBRecord": "0",
     "ShaftDBRecordCount": "0",
     "ReferenceOnlyFlag": "1",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "Reviewed Claude Research 2026-08",
     "Notes": "Reviewed Claude candidate. XXIO's proprietary shaft used as the sole stock shaft throughout the 2025 XXIO Prime driver/fairway/hybrid/iron lineup; no matching entry exists in ShaftFamilyDB."
   },
