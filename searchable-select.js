@@ -3,6 +3,11 @@
   'use strict';
   const controls = new Map();
   let openControl = null;
+  // Ten existing 44px touch rows (including the All choice); longer labels
+  // may wrap and show fewer. Keep the list scrollable on smaller viewports.
+  const MAX_VISIBLE_OPTIONS = 10;
+  const OPTION_MIN_HEIGHT = 44;
+  const MAX_LIST_HEIGHT = MAX_VISIBLE_OPTIONS * OPTION_MIN_HEIGHT;
   const make = (tag, cls, text) => {
     const el = document.createElement(tag);
     if (cls) el.className = cls;
@@ -51,6 +56,7 @@
     bar.append(input, clear);
     const list = make('div', 'fis-select-list');
     list.id = id + 'List';
+    list.style.maxHeight = MAX_LIST_HEIGHT + 'px';
     list.setAttribute('role', 'listbox');
     list.setAttribute('aria-label', name + ' options');
     const empty = make('div', 'fis-select-empty', 'No matching options');
@@ -75,12 +81,20 @@
       const width = vv ? vv.width : window.innerWidth, height = vv ? vv.height : window.innerHeight;
       const w = Math.min(Math.max(r.width, 270), width - 16);
       const bottom = top + height;
-      const below = bottom - r.bottom - 8, above = r.top - top - 8;
-      const useAbove = below < 230 && above > below;
-      const room = Math.max(112, Math.min(350, useAbove ? above : below));
+      const below = bottom - r.bottom - 12, above = r.top - top - 12;
       popup.style.width = w + 'px';
       popup.style.left = Math.max(left + 8, Math.min(r.left, left + width - w - 8)) + 'px';
-      popup.style.maxHeight = Math.min(room, height - 16) + 'px';
+      // Existing popup chrome: 8px padding + 1px border per side, 4px gap,
+      // plus the search bar, and (only when visible) the empty-results notice.
+      const desiredHeight = 22 + (bar.offsetHeight || 44)
+        + Math.min(MAX_LIST_HEIGHT, list.scrollHeight)
+        + (empty.hidden ? 0 : 4 + empty.offsetHeight);
+      // Prefer below when the list fits; otherwise use the roomier side.
+      // Keep the search row usable with the iPad keyboard open, and never
+      // extend beyond the visual viewport (allow overlap in tight spaces).
+      const useAbove = below < desiredHeight && above > below;
+      const room = Math.max(112, useAbove ? above : below);
+      popup.style.maxHeight = Math.max(0, Math.min(room, height - 16)) + 'px';
       popup.style.top = Math.max(top + 8, Math.min(useAbove ? r.top - popup.offsetHeight - 4 : r.bottom + 4, bottom - popup.offsetHeight - 8)) + 'px';
     }
     function setActive(index, scroll = true) {
